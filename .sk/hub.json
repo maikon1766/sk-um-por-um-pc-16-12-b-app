@@ -1,0 +1,17 @@
+{
+  "titulo": "SK-Um-por-Um-PC-16-12-B",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "app/index.html",
+      "nome": "SK Um por Um",
+      "desc": "",
+      "on": true,
+      "icone": "app/icons/icon.svg"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "claro",
+  "links": []
+}

@@ -1,0 +1,51 @@
+{
+  "name": "sk-um-por-um-pc-16-12-b",
+  "version": "1.0.0",
+  "description": "SK-Um-por-Um-PC-16-12-B",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7915,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikon1766.skumporumpc1612b.pc",
+    "productName": "SK-Um-por-Um-PC-16-12-B",
+    "executableName": "sk-um-por-um-pc-16-12-b",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SK-Um-por-Um-PC-16-12-B",
+      "artifactName": "sk-um-por-um-pc-16-12-b-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "sk-um-por-um-pc-16-12-b-sem-instalar.exe"
+    }
+  }
+}
